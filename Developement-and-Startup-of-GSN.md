@@ -4,8 +4,6 @@
 
 You can find the old GSN documentation of the project at [wiki](https://github.com/LSIR/gsn/wiki).
 
-## Running and deploying GSN
-
 ### Quick demo with Vagrant
 
 On any computer that can run [VirtualBox](https://www.virtualbox.org/) (or any other supported virtual machine provider), install [Vagrant](https://www.vagrantup.com/). To use the `Vagrantfile` provided, go into the folder with the `Vagrantfile` and type `vagrant up` in your terminal. To connect to the virtual box instance, use `vagrant ssh`. When connected the GIT Repository can be cloned onto the VM. If you want to use Visual Studio Code to connect to the running VM use `vagrant ssh-config` and copy the information to ssh config by pressing `F1` or `STRG + Shift + P` in VSCode and choose `Remote-SSH: Open SSH- Configuration file` (Remote-SSH Plugin must be installed in VSCode). 
