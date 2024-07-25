@@ -1,7 +1,5 @@
 # Developement and Startup of GSN
 
-GSN is a software middleware designed to facilitate the deployment and programming of sensor networks.
-
 ## Old Documentation
 
 You can find the old GSN documentation of the project at [wiki](https://github.com/LSIR/gsn/wiki).
