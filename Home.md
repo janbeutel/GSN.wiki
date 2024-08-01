@@ -1,4 +1,4 @@
-# Welcome to the GSN-Permasense2 Wiki!
+# Welcome to the GSN-PermaSense2 Wiki!
 
 
 Development version is `2.0.4`:
